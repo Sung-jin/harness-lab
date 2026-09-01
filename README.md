@@ -21,5 +21,5 @@
 
 ## GitHub
 
-- 이 repo → **public** (예정)
-- paired: `harness-private` (private)
+- 이 repo → **public** (`Sung-jin/harness-lab`)
+- paired: `harness-private` (private, sibling repo)
