@@ -1,0 +1,32 @@
+# spec → code → review 워크플로 (정의용, 자동 실행은 추후)
+name: spec-code-review
+version: 1
+
+steps:
+  - id: spec
+    role: planner
+    inputs:
+      - harness/global/
+      - harness/contexts/{context}/
+      - projects/{project}/specs/
+    output: spec-summary.md
+
+  - id: code
+    role: implementer
+    depends_on: [spec]
+    executor: cursor-cli  # 외부: Cursor CLI / API
+    inputs:
+      - spec-summary.md
+    output: code-diff
+
+  - id: review
+    role: reviewer
+    depends_on: [code]
+    inputs:
+      - harness/global/review-checklist.md
+      - code-diff
+    output: review-report.md
+
+# 변수 (실행 시 지정)
+# context: example | company-a
+# project: toy-example
