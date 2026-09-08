@@ -2,7 +2,8 @@
 
 공개용 AI 개발 하네스 — 규칙, 워크플로, **예시** 컨텍스트, 토이 프로젝트.
 
-실제 환경 구성은 sibling `harness-private/` 를 본다.
+실제 환경 구성은 sibling 서브모듈 `harness-private/` 를 본다.  
+둘은 상위 **private 메타 repo** 에서 함께 관리된다.
 
 ## 구조
 
@@ -18,10 +19,10 @@
 
 ## 사용
 
-1. `harness-lab` 과 `harness-private` 을 형제 폴더로 clone한다
-2. 공통 맥락은 `AGENTS.md` · `harness/` · `projects/*/specs/` 를 기준으로 한다
-3. 쓰는 툴의 어댑터를 연다 (지금은 `.cursor/`; 상위 `harness.code-workspace` 는 에디터 편의)
+1. 메타 repo를 `git clone --recurse-submodules` 하거나, 이 repo와 `harness-private` 을 형제로 둔다
+2. 공통 맥락은 `AGENTS.md` · `harness/` · `projects/*/specs/` 기준
+3. 툴 어댑터는 지금은 `.cursor/` (상위 `harness.code-workspace` 는 에디터 편의)
 
 목표는 툴 중립 템플릿이다. 지금은 Cursor 우선으로 진행한다.
 
-이 repo에는 민감정보를 넣지 않는다. private에서 lab으로 옮길 때는 placeholder로 치환한다.
+이 repo에는 민감정보를 넣지 않는다.

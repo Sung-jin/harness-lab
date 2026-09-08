@@ -11,7 +11,8 @@
 | 내용 | global, workflows, example, toy, docs | 환경 컨텍스트, infra, secrets |
 | 민감정보 | 금지 | 가능 (`secrets/` 는 gitignore) |
 
-lab은 재사용 가능한 뼈대, private은 실제 구성·참조용 베이스다.
+lab은 재사용 가능한 뼈대, private은 실제 구성·참조용 베이스다.  
+상위 private 메타 repo에서 서브모듈로 묶이거나, sibling으로 함께 연다.
 
 ## 작업 규칙
 

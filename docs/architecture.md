@@ -3,13 +3,17 @@
 ## Workspace layout
 
 ```text
-<workspace>/
-  harness.code-workspace   ← 에디터 편의 (있으면 사용)
-  harness-lab/             ← public: 재사용 가능한 하네스
-  harness-private/         ← private: 실제 구성·참조용 베이스
+harness/                 ← private 메타 repo
+  harness.code-workspace
+  harness-lab/           ← submodule (public)
+  harness-private/       ← submodule (private)
 ```
 
-루트는 git이 아니다. lab은 공개용 하네스, private은 실제 구성·참조용 베이스다.
+메타는 클론 진입점과 workspace 파일을 관리한다.  
+lab은 공개용 하네스, private은 실제 구성·참조용 베이스다.
+
+권한 있는 사용자: `git clone --recurse-submodules <meta-url>`  
+운영만: `harness-private` 단독 clone.
 
 ## 관심사 분리
 
@@ -29,7 +33,7 @@
   지금은 Cursor 쪽. 목표: 동일 워크플로에 다른 AI 실행기를 붙일 수 있음
 ```
 
-공통 내용은 Markdown으로만 관리한다. 툴 설정은 그 위에 얹는 인터페이스/어댑터다.
+공통 내용은 Markdown으로만 관리한다. 툴 설정은 그 위에 얹는 어댑터다.
 
 ## Harness layers
 
@@ -37,7 +41,7 @@
 2. **Context** — 예시는 lab, 실제 환경은 `harness-private/contexts/`
 3. **Project** — `projects/<name>/specs/` + `repo/`
 4. **Workflow** — `harness/workflows/` (실행기는 교체 가능)
-5. **Tool adapter** — `.cursor/` 등 (툴이 공통 MD를 읽게 연결)
+5. **Tool adapter** — `.cursor/` 등
 
 ## Runtime (목표)
 
@@ -47,4 +51,4 @@
 [bastion] ──VPN──┘   (선택)
 ```
 
-지금은 Cursor 위주로 같은 레이아웃을 검증한다. Infra 템플릿·실 설정은 `harness-private/infra/`.
+지금은 Cursor 위주로 검증한다. Infra: `harness-private/infra/`.
