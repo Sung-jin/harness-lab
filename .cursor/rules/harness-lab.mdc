@@ -3,8 +3,8 @@ description: harness-lab 공통 규칙 (public)
 alwaysApply: true
 ---
 
-harness-lab = 공개 가능한 템플릿·예시·토이.
+harness-lab = 공개용 템플릿·예시·토이.
 
-- `harness-private` = 실 infra·회사 컨텍스트 (민감정보)
-- lab에 실 IP, 회사명, secrets 커밋 금지
+- `harness-private` = 실제 구성·참조용 베이스 (민감정보)
+- lab에 실 IP, 환경명, secrets 커밋 금지
 - 구현 전 `projects/*/specs/` 확인

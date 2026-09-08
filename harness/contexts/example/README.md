@@ -1,6 +1,6 @@
 # Example Context (샘플)
 
-실제 회사/인프라 정보는 넣지 않습니다. `company-a` 등 복사해서 사용하세요.
+실제 환경/인프라 정보는 넣지 않는다. private의 `contexts/<env>/` 로 복사해 사용한다.
 
 ## 포함할 것
 

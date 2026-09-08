@@ -1,6 +1,6 @@
 # Domain (example)
 
-이 파일은 **샘플**입니다. 실제 회사 컨텍스트는 `contexts/<company>/` 에 복사 후 작성.
+이 파일은 **샘플**이다. 실제 환경 컨텍스트는 private의 `contexts/<env>/` 에 복사 후 작성한다.
 
 ## 용어
 
