@@ -1,4 +1,5 @@
 # spec → code → review 워크플로 (정의용, 자동 실행은 추후)
+# executor 는 교체 가능. 지금은 cursor 계열을 기본으로 둔다.
 name: spec-code-review
 version: 1
 
@@ -14,7 +15,7 @@ steps:
   - id: code
     role: implementer
     depends_on: [spec]
-    executor: cursor-cli  # 외부: Cursor CLI / API
+    executor: cursor  # 목표: 다른 AI 실행기로 교체 가능 (codex 등)
     inputs:
       - spec-summary.md
     output: code-diff
@@ -28,5 +29,5 @@ steps:
     output: review-report.md
 
 # 변수 (실행 시 지정)
-# context: example | company-a
+# context: example | <env>
 # project: toy-example

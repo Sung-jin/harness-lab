@@ -1,6 +1,7 @@
 # Agent Harness — harness-lab
 
-이 repo는 **공개용** 하네스 레이어다.
+이 repo는 **공개용** 하네스 레이어다.  
+이 파일과 `harness/` · `projects/*/specs/` 가 **툴 중립 소스 오브 트루스**다. `.cursor/` 등 툴 설정은 어댑터일 뿐이다.
 
 ## 두 repo 역할
 
@@ -10,7 +11,7 @@
 | 내용 | global, workflows, example, toy, docs | 환경 컨텍스트, infra, secrets |
 | 민감정보 | 금지 | 가능 (`secrets/` 는 gitignore) |
 
-lab은 재사용 가능한 뼈대, private은 실제 구성·참조용 베이스다. 루트 workspace에서 형제로 두고 함께 연다.
+lab은 재사용 가능한 뼈대, private은 실제 구성·참조용 베이스다.
 
 ## 작업 규칙
 
@@ -18,9 +19,10 @@ lab은 재사용 가능한 뼈대, private은 실제 구성·참조용 베이스
 2. 실 IP·환경명·시크릿은 **lab에 쓰지 말 것** → private으로
 3. 리뷰: `harness/global/review-checklist.md`
 4. private 내용을 lab에 옮길 때는 placeholder로 치환
+5. 공통 규칙을 툴 설정에만 두지 말 것 — 여기(MD)에 쓰고 어댑터는 얇게 유지
 
-## 워크플로 (현재: 수동)
+## 워크플로
 
-1. Spec → 2. Code (Cursor) → 3. Review
-
-자동 핑퐁은 `harness/workflows/` 정의 후 서버에서 실행 예정.
+- 현재: 수동 Spec → Code → Review (**실행은 Cursor 우선**)
+- 목표: 동일 워크플로에 다른 AI 실행기(Codex 등)를 어댑터로 붙일 수 있게
+- 정의: `harness/workflows/` · 원칙: `docs/decisions/003-tool-agnostic-adapters.md`
