@@ -29,5 +29,5 @@ steps:
     output: review-report.md
 
 # 변수 (실행 시 지정)
-# context: example | <env>
-# project: toy-example
+# project: example
+# context: example

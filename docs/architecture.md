@@ -20,9 +20,8 @@ lab은 공개용 하네스, private은 실제 구성·참조용 베이스다.
 ```text
 [공통 하네스 — 소스 오브 트루스]
   AGENTS.md
-  harness/global/
-  harness/contexts/
-  harness/workflows/
+  harness/global/ · harness/registry.md
+  harness/contexts/ · harness/workflows/
   projects/*/specs/
 
 [툴 어댑터 — 환경·툴마다]
@@ -37,11 +36,14 @@ lab은 공개용 하네스, private은 실제 구성·참조용 베이스다.
 
 ## Harness layers
 
-1. **Global** — `harness/global/` (lab)
-2. **Context** — 예시는 lab, 실제 환경은 `harness-private/contexts/`
-3. **Project** — `projects/<name>/specs/` + `repo/`
-4. **Workflow** — `harness/workflows/` (실행기는 교체 가능)
-5. **Tool adapter** — `.cursor/` 등
+1. **Global** — `harness/global/` (lab) — 성향·스타일·리뷰
+2. **Registry** — `harness/registry.md` (lab), `contexts/registry.md` (private) — project↔context 연결
+3. **Context** — 스켈레톤은 lab `harness/contexts/`, 실내용은 private `contexts/`
+4. **Project** — `projects/<name>/specs/` + `repo/`
+5. **Workflow** — `harness/workflows/` (실행기는 교체 가능)
+6. **Tool adapter** — `.cursor/` 등
+
+컨텍스트 이름 = 프로젝트 이름일 필요 없다. 연결은 registry에 둔다.
 
 ## Runtime (목표)
 
