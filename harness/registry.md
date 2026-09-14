@@ -17,4 +17,5 @@
 1. 프로젝트 추가·컨텍스트 연결 변경 시 **이 표를 먼저** 갱신한다
 2. 프로젝트 `specs/000-overview.md`에도 사용 컨텍스트를 한 줄로 적는다 (상세는 여기)
 3. private 쪽 실 매핑 요약은 `harness-private/contexts/registry.md` 를 본다
-4. 에이전트 작업 시: overview + 이 registry로 context 경로를 고른 뒤 `@` 한다
+4. 에이전트 작업 시: 메타 `AGENTS.md` · overview + 이 registry로 context 경로를 고른 뒤 `@` 한다
+5. 복붙 프롬프트: 메타 `docs/HOW-TO-WORK.md` 의 「프로젝트 작업」 절
