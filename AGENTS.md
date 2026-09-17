@@ -20,11 +20,12 @@ lab은 재사용 가능한 뼈대, private은 실제 구성·참조용 베이스
 
 1. 스펙 없이 큰 변경 금지 — `projects/*/specs/` 먼저
 2. 실 IP·환경명·시크릿은 **lab에 쓰지 말 것** → private으로
-3. 리뷰: `harness/global/review-checklist.md`
+3. 리뷰: `harness/global/review-checklist.md` · 성향: `harness/global/working-principles.md`
 4. private 내용을 lab에 옮길 때는 placeholder로 치환
 5. 공통 규칙을 툴 설정에만 두지 말 것 — 여기(MD)에 쓰고 어댑터는 얇게 유지
 6. 프로젝트·컨텍스트 연결은 `harness/registry.md` (이름은 1:1 강제 아님)
 7. 제품 코딩 채팅에서는 하네스 구조·registry를 바꾸지 말 것 (메타 HOW-TO-WORK)
+8. 합의된 방식·예외 변경은 요청 시 global / context / specs 에 반영
 
 ## 워크플로
 

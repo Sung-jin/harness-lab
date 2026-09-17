@@ -3,7 +3,7 @@ description: Cursor 어댑터 — harness-lab (공통은 AGENTS.md)
 alwaysApply: true
 ---
 
-이 파일은 Cursor용 어댑터다. 상세 규칙은 이 repo `AGENTS.md` 와 `harness/` 를 따른다.
+이 파일은 Cursor용 어댑터다. 상세 규칙은 이 repo `AGENTS.md` 와 `harness/global/`(`working-principles` 포함) · `harness/` 를 따른다.
 워크스페이스 전체 진입은 메타 루트 `AGENTS.md` · `docs/HOW-TO-WORK.md`.
 
 - harness-lab = 공개용 템플릿·예시
