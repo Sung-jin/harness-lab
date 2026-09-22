@@ -8,7 +8,10 @@
 
 - `000-overview.md` — 목표, 범위, 합의/미결
 - `001-delivery-model.md` — 최종 두 덩어리 (Docker 묶음 + 인터페이스 라이브러리)
-- `003-compose-model.md` — 비율(전체 스케일) vs 자르기(내부 사각형). 노멀라이즈 오디오+영상
+- `002-ffmpeg-runtime.md` — 지금 ffmpeg 초안 vs 최종 묶음
+- `003-compose-model.md` — 공간·시간 클립. sound만 오디오. mp4/jpeg
+- `004-job-api.md` — encoding id, FIFO, 선택 콜백
+- `005-language.md` — Go 서버 + TypeScript 클라이언트
 
 ## 규칙
 
