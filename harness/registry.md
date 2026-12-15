@@ -11,11 +11,11 @@
 | Project | Context (lab 스켈레톤) | Context (private · 작업 시) | 비고 |
 |---------|------------------------|-----------------------------|------|
 | `projects/example` | `harness/contexts/example` | `harness-private/contexts/example` | 하네스 검증용 한 줄 |
+| `projects/layerkit` | (없음) | `harness-private/contexts/layerkit` | 미디어 합성 툴킷 |
 
 ## 규칙
 
 1. 프로젝트 추가·컨텍스트 연결 변경 시 **이 표를 먼저** 갱신한다
 2. 프로젝트 `specs/000-overview.md`에도 사용 컨텍스트를 한 줄로 적는다 (상세는 여기)
 3. private 쪽 실 매핑 요약은 `harness-private/contexts/registry.md` 를 본다
-4. 에이전트 작업 시: 메타 `AGENTS.md` · overview + 이 registry로 context 경로를 고른 뒤 `@` 한다
-5. 복붙 프롬프트: 메타 `docs/HOW-TO-WORK.md` 의 「프로젝트 작업」 절
+4. 메타 `AGENTS.md`에서 작업 순서를 확인하고 이 표로 컨텍스트를 고른다. 공개 예시는 lab 스켈레톤을 사용할 수 있다.

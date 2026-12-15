@@ -12,7 +12,3 @@ wireguard/
 .DS_Store
 __pycache__/
 .terraform/
-
-# Project repos (clone separately)
-projects/*/repo/*
-!projects/*/repo/.gitkeep

@@ -13,6 +13,6 @@ Accepted
 ## 결정
 
 1. 하네스 = git에 두는 작업 환경 (규칙, contexts, workflows, specs) — **툴 중립 MD가 본체**
-2. AI 실행기는 교체 가능. **지금은 Cursor 우선**, 목표는 어떤 AI든 어댑터로 붙일 수 있게 (ADR-003)
+2. AI 실행기는 교체 가능하며 같은 작업 문서를 읽는다 (ADR-003)
 3. 공개 레이어와 실제 구성 레이어는 repo를 나눈다 (ADR-002)
 4. 현재 워크플로는 수동 spec → code → review. 자동 핑퐁은 장기 목표
