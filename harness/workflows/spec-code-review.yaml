@@ -1,5 +1,5 @@
 # spec → code → review 워크플로 (정의용, 자동 실행은 추후)
-# executor 는 교체 가능. 지금은 cursor 계열을 기본으로 둔다.
+# context는 registry에서 선택한다. 경로는 lab 루트 기준이며 context는 선택한 저장소에서 읽는다.
 name: spec-code-review
 version: 1
 
@@ -8,14 +8,13 @@ steps:
     role: planner
     inputs:
       - harness/global/
-      - harness/contexts/{context}/
+      - "{context}"
       - projects/{project}/specs/
     output: spec-summary.md
 
   - id: code
     role: implementer
     depends_on: [spec]
-    executor: cursor  # 목표: 다른 AI 실행기로 교체 가능 (codex 등)
     inputs:
       - spec-summary.md
     output: code-diff
@@ -30,4 +29,4 @@ steps:
 
 # 변수 (실행 시 지정)
 # project: example
-# context: example
+# context: harness/contexts/example/ (공개 예시)

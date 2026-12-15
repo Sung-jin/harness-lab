@@ -1,13 +1,6 @@
 ---
-description: Cursor 어댑터 — harness-lab (공통은 AGENTS.md)
+description: 하네스 공통 지침 안내
 alwaysApply: true
 ---
 
-이 파일은 Cursor용 어댑터다. 상세 규칙은 이 repo `AGENTS.md` 와 `harness/` 를 따른다.
-워크스페이스 전체 진입은 메타 루트 `AGENTS.md` · `docs/HOW-TO-WORK.md`.
-
-- harness-lab = 공개용 템플릿·예시
-- harness-private = 실제 구성·참조용 베이스 (민감정보)
-- lab에 실 IP, 환경명, secrets 커밋 금지
-- 구현 전 `projects/*/specs/` 와 `harness/registry.md` 확인
-- 프로젝트 작업 채팅에서는 registry·구조 변경하지 말 것
+이 저장소의 `AGENTS.md`를 따른다. 메타 하네스에서 시작한 작업은 메타 루트의 `AGENTS.md`도 적용한다.

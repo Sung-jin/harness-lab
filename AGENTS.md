@@ -28,7 +28,6 @@ lab은 재사용 가능한 뼈대, private은 실제 구성·참조용 베이스
 
 ## 워크플로
 
-- 현재: 수동 Spec → Code → Review (**실행은 Cursor 우선**)
-- 목표: 동일 워크플로에 다른 AI 실행기(Codex 등)를 어댑터로 붙일 수 있게
+- Spec → Code → Review를 수동으로 진행한다. 실행 도구는 작업 환경에 맞춰 선택한다.
 - 정의: `harness/workflows/` · 원칙: `docs/decisions/003-tool-agnostic-adapters.md`
 - 운영·프롬프트: 메타 `docs/HOW-TO-WORK.md`
